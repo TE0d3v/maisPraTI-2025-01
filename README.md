@@ -1,6 +1,4 @@
 # DevFullStack-T1-2025
-
-# DevFullStack-T1-2025
 ================
 
 ## Introdução
